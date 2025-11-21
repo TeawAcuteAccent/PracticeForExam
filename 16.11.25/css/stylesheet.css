@@ -1,5 +1,14 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+#grid-container{
+    display: grid;
+    grid-template-areas: "header"
+                         "section"
+                         "main"
+                         "footer";
 }
 
 #logo a{
@@ -13,7 +22,12 @@
 .universal-header{
     background-color: #90a6d4;
     margin: 0rem;
+    padding: 1rem;
+    width: 100%;
     display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    justify-content: space-between;
 }
 
 h1, h2{
@@ -30,10 +44,17 @@ h1, h2{
 }
 
 main{
-
+    margin: 1rem;
 }
 
 footer{
     background-color: #919191;
+    width: 100%;
 }
 
+#produkt-kort{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    margin: 1rem;
+}
