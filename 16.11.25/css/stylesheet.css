@@ -1,0 +1,39 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#logo a{
+    color: #ffffff;
+    font-size: 1cm;
+    text-decoration: none;
+    
+    
+}
+
+.universal-header{
+    background-color: #90a6d4;
+    margin: 0rem;
+    display: grid;
+}
+
+h1, h2{
+    color:#505b72;
+}
+
+#hero-section{
+    background-image: url(https://picsum.photos/seed/picsum/200/900);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding: 1rem;
+    margin: 0;
+}
+
+main{
+
+}
+
+footer{
+    background-color: #919191;
+}
+
